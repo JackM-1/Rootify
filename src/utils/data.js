@@ -1,0 +1,17 @@
+export const PRODUCTS = [
+  { id: 1, name: 'Monstera Deliciosa', category: 'Indoor', price: 45, light: 'Medium', size: 'Large', petFriendly: false, icon: '🌿', inStock: true, description: 'Iconic split-leaf beauty that thrives in bright indirect light.' },
+  { id: 2, name: 'Snake Plant', category: 'Indoor', price: 35, light: 'Low', size: 'Medium', petFriendly: true, icon: '🐍', inStock: true, description: 'Nearly indestructible, perfect for beginners and low-light spaces.' },
+  { id: 3, name: 'Fiddle Leaf Fig', category: 'Indoor', price: 65, light: 'High', size: 'Large', petFriendly: false, icon: '🎻', inStock: true, description: 'Dramatic large leaves that make a bold statement in any room.' },
+  { id: 4, name: 'Succulent Collection', category: 'Indoor', price: 25, light: 'High', size: 'Small', petFriendly: true, icon: '🌵', inStock: true, description: 'A charming mix of low-maintenance succulents in a decorative pot.' },
+  { id: 5, name: 'Peace Lily', category: 'Indoor', price: 40, light: 'Low', size: 'Medium', petFriendly: false, icon: '🕊️', inStock: true, description: 'Elegant white blooms and lush foliage, purifies the air.' },
+  { id: 6, name: 'String of Pearls', category: 'Indoor', price: 30, light: 'Medium', size: 'Small', petFriendly: false, icon: '📿', inStock: true, description: 'Delicate trailing beads that add whimsy to any shelf.' },
+  { id: 7, name: 'Boston Fern', category: 'Indoor', price: 38, light: 'Medium', size: 'Medium', petFriendly: true, icon: '🌿', inStock: true, description: 'Classic feathery fronds that love humidity and bright indirect light.' },
+  { id: 8, name: 'Aloe Vera', category: 'Indoor', price: 28, light: 'High', size: 'Medium', petFriendly: true, icon: '🌱', inStock: true, description: 'Healing succulent with medicinal gel inside its leaves.' },
+  { id: 9, name: 'Rubber Plant', category: 'Indoor', price: 55, light: 'Medium', size: 'Large', petFriendly: false, icon: '🪴', inStock: true, description: 'Bold, glossy leaves in deep burgundy-green that grow tall.' },
+  { id: 10, name: 'ZZ Plant', category: 'Indoor', price: 42, light: 'Low', size: 'Medium', petFriendly: true, icon: '🌴', inStock: true, description: 'The ultimate low-maintenance plant with waxy, dark green leaves.' },
+  { id: 11, name: 'Lavender', category: 'Outdoor', price: 22, light: 'High', size: 'Medium', petFriendly: true, icon: '💜', inStock: true, description: 'Fragrant purple blooms that attract pollinators and soothe the senses.' },
+  { id: 12, name: 'Rose Bush', category: 'Outdoor', price: 48, light: 'High', size: 'Large', petFriendly: false, icon: '🌹', inStock: true, description: 'Classic romantic blooms in rich red, perfect for the garden.' },
+  { id: 13, name: 'Sunflower', category: 'Outdoor', price: 15, light: 'High', size: 'Large', petFriendly: true, icon: '🌻', inStock: true, description: 'Cheerful giant blooms that follow the sun all day long.' },
+  { id: 14, name: 'Bamboo', category: 'Indoor', price: 32, light: 'Medium', size: 'Medium', petFriendly: true, icon: '🎍', inStock: true, description: 'Lucky bamboo brings calm and positive energy to any space.' },
+  { id: 15, name: 'Orchid', category: 'Indoor', price: 45, light: 'Medium', size: 'Small', petFriendly: false, icon: '🌸', inStock: true, description: 'Exotic, long-lasting blooms in stunning colors.' },
+]

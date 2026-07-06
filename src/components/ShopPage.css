@@ -1,0 +1,128 @@
+.shop-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 56px;
+  align-items: start;
+}
+.filter-panel {
+  background: var(--white);
+  padding: 24px 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--green-100);
+  position: sticky;
+  top: 120px;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+}
+
+.filter-panel h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gray-600);
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--gray-200);
+  padding-bottom: 10px;
+}
+.filter-group { margin-bottom: 20px; }
+.filter-group label {
+  display: block;
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--charcoal);
+  margin-bottom: 6px;
+}
+.filter-group select,
+.filter-group input[type="text"],
+.filter-group input[type="number"] {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: var(--white);
+  transition: var(--transition);
+  font-family: 'Inter', sans-serif;
+}
+.filter-group select:focus,
+.filter-group input[type="text"]:focus,
+.filter-group input[type="number"]:focus {
+  outline: none;
+  border-color: var(--green-500);
+  box-shadow: 0 0 0 3px rgba(82,183,136,0.15);
+}
+.filter-group .checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+.filter-group .checkbox-group label {
+  font-weight: 400;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.filter-group .checkbox-group input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--green-600);
+}
+.filter-group .price-inputs {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.filter-group .price-inputs input {
+  width: 70px;
+  padding: 6px 8px;
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.filter-group .price-inputs span {
+  color: var(--gray-600);
+  font-size: 0.85rem;
+}
+.filter-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+.filter-actions button {
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  transition: var(--transition);
+  flex: 1;
+}
+
+.filter-actions .apply-btn {
+  background: var(--green-700);
+  color: white;
+}
+
+.filter-actions .apply-btn:hover { 
+  background: var(--green-900); 
+}
+
+.filter-actions .reset-btn {
+  background: var(--gray-200);
+  color: var(--charcoal);
+}
+
+.filter-actions .reset-btn:hover {
+  background: var(--gray-400);
+  color: white;
+}
+
+@media (max-width: 992px) {
+  .shop-layout { grid-template-columns: 1fr; gap: 32px; }
+  .filter-panel { position: static; }
+}

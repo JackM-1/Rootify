@@ -1,0 +1,76 @@
+.survey-page {
+  padding: 48px 0;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.survey-card {
+  background: var(--white);
+  padding: 32px 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--green-100);
+}
+.survey-card h2 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+.survey-card .sub {
+  color: var(--gray-600);
+  margin-bottom: 24px;
+}
+.survey-card .form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  resize: vertical;
+  min-height: 100px;
+  transition: var(--transition);
+}
+.survey-card .form-group textarea:focus {
+  outline: none;
+  border-color: var(--green-500);
+  box-shadow: 0 0 0 3px rgba(82,183,136,0.12);
+}
+.survey-card .star-rating {
+  display: flex;
+  gap: 8px;
+  font-size: 2rem;
+  cursor: pointer;
+  margin: 8px 0 12px;
+}
+.survey-card .star-rating span {
+  transition: var(--transition);
+  color: var(--gray-200);
+}
+.survey-card .star-rating span.active { color: #f4a261; }
+.survey-card .star-rating span:hover { transform: scale(1.15); }
+.survey-card .submit-btn {
+  background: var(--green-700);
+  color: white;
+  padding: 12px 40px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: var(--transition);
+  margin-top: 8px;
+  border: none;
+  cursor: pointer;
+}
+.survey-card .submit-btn:hover {
+  background: var(--green-900);
+  transform: translateY(-2px);
+}
+.survey-thanks {
+  text-align: center;
+  padding: 40px 20px;
+}
+.survey-thanks .big-icon { font-size: 4rem; margin-bottom: 12px; }
+
+@media (max-width: 640px) {
+  .survey-card { padding: 20px 16px; }
+}

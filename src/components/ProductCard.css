@@ -1,0 +1,84 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  margin: 0 24px;  
+}
+.product-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px 16px 20px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 1px solid var(--green-100);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--green-300);
+}
+.product-card .plant-icon { font-size: 4rem; margin-bottom: 8px; }
+.product-card .name {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--charcoal);
+  margin: 4px 0 2px;
+}
+.product-card .category-tag {
+  font-size: 0.75rem;
+  color: var(--gray-600);
+  background: var(--green-50);
+  padding: 2px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.product-card .price {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--green-700);
+  margin: 6px 0 10px;
+}
+.product-card .add-btn {
+  background: var(--green-100);
+  color: var(--green-700);
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: var(--transition);
+  width: 100%;
+  border: 1px solid transparent;
+}
+.product-card .add-btn:hover {
+  background: var(--green-700);
+  color: white;
+}
+.product-card .add-btn.in-cart {
+  background: var(--green-700);
+  color: white;
+}
+.product-card .badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--green-500);
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.product-card .badge.sale { background: #e76f51; }
+
+@media (max-width: 640px) {
+  .product-card { padding: 16px 12px; }
+}

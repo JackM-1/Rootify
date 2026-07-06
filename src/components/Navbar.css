@@ -1,0 +1,85 @@
+header {
+  background: var(--white);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 14px 0;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--green-700);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.logo i { color: var(--green-500); font-size: 1.6rem; }
+.nav-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.nav-links a {
+  font-weight: 500;
+  color: var(--charcoal);
+  transition: var(--transition);
+  font-size: 0.95rem;
+  position: relative;
+  cursor: pointer;
+}
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--green-500);
+  transition: var(--transition);
+}
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+.nav-links a:hover { color: var(--green-700); }
+.nav-links a.active {
+  color: var(--green-700);
+  font-weight: 600;
+}
+.cart-badge {
+  background: var(--green-500);
+  color: white;
+  border-radius: 50%;
+  padding: 2px 8px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-left: 4px;
+  position: relative;
+  top: -6px;
+}
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-icons a {
+  color: var(--charcoal);
+  font-size: 1.2rem;
+  transition: var(--transition);
+  position: relative;
+  cursor: pointer;
+}
+.nav-icons a:hover { color: var(--green-700); }
+
+@media (max-width: 640px) {
+  .nav-links { gap: 16px; font-size: 0.85rem; }
+  .header-inner { flex-wrap: wrap; gap: 8px; }
+}

@@ -1,0 +1,109 @@
+/* ─── HERO ─── */
+.hero {
+  background: linear-gradient(135deg, var(--green-50) 0%, var(--green-100) 100%);
+  padding: 72px 0 64px;
+  border-radius: 0 0 48px 48px;
+  margin-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '🌿';
+  position: absolute;
+  right: 10%;
+  top: 10%;
+  font-size: 12rem;
+  opacity: 0.10;
+  transform: rotate(15deg);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero h1 span { color: var(--green-600); }
+.hero p {
+  font-size: 1.15rem;
+  color: var(--gray-600);
+  margin: 20px 0 32px;
+  max-width: 480px;
+}
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-image .plant-illustration {
+  font-size: 12rem;
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 20px 40px rgba(45,106,79,0.15));
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+/* ─── DEAL BANNER ─── */
+.deal-banner {
+  background: linear-gradient(135deg, var(--green-700), var(--green-600));
+  border-radius: var(--radius);
+  padding: 32px 40px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 32px 0 48px;
+}
+.deal-banner h3 {
+  color: white;
+  font-size: 1.6rem;
+  margin-bottom: 4px;
+}
+.deal-banner p { opacity: 0.9; font-size: 1rem; }
+.deal-banner .btn-primary {
+  background: white;
+  color: var(--green-700);
+}
+.deal-banner .btn-primary:hover {
+  background: var(--green-50);
+  transform: translateY(-2px);
+}
+
+/* ─── HOME PAGE QUICK FILTER BAR ─── */
+.home-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+.home-filter-bar input,
+.home-filter-bar select {
+  padding: 8px 16px;
+  border: 1px solid var(--gray-200);
+  border-radius: 30px;
+  font-family: 'Inter', sans-serif;
+  background: white;
+}
+.home-filter-bar input { flex: 1; min-width: 160px; }
+
+@media (max-width: 992px) {
+  .hero-grid { grid-template-columns: 1fr; text-align: center; }
+  .hero p { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+}
+@media (max-width: 640px) {
+  .hero { padding: 40px 0 32px; }
+  .deal-banner { flex-direction: column; text-align: center; }
+  .home-filter-bar { flex-direction: column; align-items: stretch; }
+}
